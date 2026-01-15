@@ -1,0 +1,311 @@
+:root {
+    /* Bright, friendly colors for school theme */
+    --bg-color: #f0f7ff;
+    /* Very light blue background */
+    --main-container-bg: #ffffff;
+    --primary-color: #4da6ff;
+    /* Friendly Sky Blue */
+    --secondary-color: #ffd700;
+    /* Cheerful Yellow */
+    --text-main: #333333;
+    --text-muted: #666666;
+    --border-color: #e2e8f0;
+    --card-bg: #ffffff;
+    --input-bg: #f8fafc;
+
+    --font-body: 'Noto Sans KR', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    background-image: radial-gradient(#dbeafe 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem;
+    position: relative;
+}
+
+/* Removal of dark globes, adding a simple friendly shape if needed */
+.background-globes {
+    display: none;
+    /* Removed for cleaner look */
+}
+
+/* Main Container - Notebook/Paper style */
+.glass-container {
+    width: 100%;
+    max-width: 1000px;
+    background: var(--main-container-bg);
+    border-radius: 20px;
+    border: 2px solid var(--primary-color);
+    padding: 3rem;
+    box-shadow: 8px 8px 0px rgba(77, 166, 255, 0.2);
+    /* Pop shadow */
+    margin-top: 1rem;
+}
+
+/* Header */
+.main-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    border-bottom: 3px dashed var(--border-color);
+    padding-bottom: 2rem;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.logo-area .icon {
+    font-size: 2.5rem;
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-main);
+    background: none;
+    -webkit-text-fill-color: initial;
+    /* Cute highlight effect */
+    background: linear-gradient(120deg, #bfe0ff 0%, #bfe0ff 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 40%;
+    background-position: 0 88%;
+    display: inline-block;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+/* Search Interface */
+.search-interface {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.search-title {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+    display: inline-block;
+}
+
+.search-grid.single-search {
+    display: block;
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+}
+
+.main-search-wrapper input {
+    padding: 1.2rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.main-search-wrapper .search-icon {
+    font-size: 1.2rem;
+    right: 1.5rem;
+}
+
+/* Buttons */
+.action-area {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    /* Centered buttons for friendly look */
+}
+
+button {
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px;
+    /* Pill shape */
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    outline: none;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 0 #2b80d6;
+    /* 3D effect button */
+}
+
+.primary-btn:hover {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #2b80d6;
+}
+
+.primary-btn:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+.secondary-btn {
+    background-color: #f1f5f9;
+    color: var(--text-muted);
+    border: 2px solid #e2e8f0;
+}
+
+.secondary-btn:hover {
+    background-color: #e2e8f0;
+}
+
+/* Results */
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.results-header h3 {
+    font-size: 1.2rem;
+    color: var(--text-main);
+}
+
+#result-count {
+    color: var(--primary-color);
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.editorial-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s ease;
+    position: relative;
+    top: 0;
+}
+
+.editorial-card:hover {
+    border-color: var(--primary-color);
+    top: -4px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    margin-bottom: 0.8rem;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.4;
+}
+
+.card-meta {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: #f8fafc;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+}
+
+/* Structure Tags in Card */
+.structure-preview {
+    display: grid;
+    gap: 1rem;
+}
+
+.bg-section,
+.fact-section {
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.bg-section {
+    background: #eef7ff;
+    border-left: 4px solid var(--primary-color);
+}
+
+.fact-section {
+    background: #fffce8;
+    /* Soft yellow bg */
+    border-left: 4px solid var(--secondary-color);
+}
+
+.label {
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+    display: block;
+    color: #475569;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-muted);
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 2px dashed var(--border-color);
+}
+
+/* Highlight style */
+mark.highlight {
+    background-color: #fffac1;
+    color: #d97706;
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 0 4px;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .glass-container {
+        padding: 1.5rem;
+    }
+}

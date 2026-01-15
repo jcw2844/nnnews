@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신문사설 검색 위젯</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header class="main-header">
+            <div class="logo-area">
+                <span class="icon">🏫</span>
+                <h1>창완의 신문사설DB</h1>
+            </div>
+            <p class="subtitle">10개의 엄선된 사설을 다양한 관점에서 검색하세요.</p>
+        </header>
+
+        <section class="search-interface">
+            <h2 class="search-title">신문사설 검색하기</h2>
+
+            <div class="search-grid single-search">
+                <!-- Main Search Only -->
+                <div class="form-group full-width">
+                    <div class="input-wrapper main-search-wrapper">
+                        <input type="text" id="search-all" placeholder="검색어를 입력하세요 (내용, 작성자, 배경 등 통합 검색)"
+                            autocomplete="off">
+                        <i class="search-icon">🔍</i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-area">
+                <button id="btn-search" class="primary-btn">검색</button>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="results-header">
+                <h3>검색 결과 <span id="result-count">0</span>건</h3>
+            </div>
+            <div id="results-container" class="results-grid">
+                <!-- Results will be injected here via JS -->
+                <div class="empty-state">
+                    검색 조건을 입력하면 결과가 표시됩니다.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
